@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { shortName } from "@/content/teaching";
-import { course, pages, u } from "@/lib/site";
+import { course, pages, u, sectionOf, TERM } from "@/lib/site";
 import { readWork, fileUrl, size, ext } from "@/lib/work";
 
 export function generateStaticParams() {
@@ -52,7 +52,7 @@ export default async function Page({ params }: { params: Promise<{ work: string 
   const rest = images.filter((_, k) => k !== li);
   return (
     <>
-      <div className="crumb"><Link href="/">Fall 2026</Link> / <Link href={w.group === "Pocket Sensor Pod" ? "/#sensor-pod" : "/#card-holder"}>{w.group === "Pocket Sensor Pod" ? "Pocket Sensor Pod" : "Card Holder"}</Link> / <b>{shortName(w)}</b></div>
+      <div className="crumb"><Link href="/">{TERM}</Link> / <Link href={`/#${sectionOf(w).id}`}>{sectionOf(w).nav ?? sectionOf(w).title}</Link> / <b>{shortName(w)}</b></div>
       <div className="entry course">
         <article>
           <h1>{w.project}</h1>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { course as c, summary, sections, inGroup, work, u } from "@/lib/site";
+import { course as c, summary, sections, inSection, deliverables, work, u, TERM } from "@/lib/site";
 import type { Work } from "@/content/teaching";
 
 const ext = (h: string) => (h.startsWith("/") ? u(h) : h);
@@ -29,20 +29,20 @@ export default function Home() {
       <div className="entry course">
         <article>
           <h1>{c.title}</h1>
-          <p className="meta">{c.code}, Fall 2026</p>
+          <p className="meta">{c.code}, {TERM}</p>
           <p className="authors">{c.instructors}</p>
 
           <h2>Summary</h2>
           {summary.map((p) => <p key={p.slice(0, 20)}>{p}</p>)}
 
           <h2>Deliverables</h2>
-          <ul className="plain">{sections.map((s) => <li key={s.id}><a className="lnk" href={`#${s.id}`}>{s.title}</a></li>)}</ul>
+          <ul className="plain">{deliverables.map((d) => <li key={d.text}>{d.href ? <a className="lnk" href={d.href}>{d.text}</a> : d.text}</li>)}</ul>
 
           <h2>Prerequisites</h2>
           <p>{c.prerequisites}</p>
 
           {sections.map((s, i) => {
-            const list = inGroup(s.group);
+            const list = inSection(s);
             return (
               <section key={s.id} id={s.id}>
                 <h2>{String(i + 1).padStart(2, "0")} · {s.title}</h2>
@@ -72,12 +72,12 @@ export default function Home() {
         </article>
         <aside className="info" aria-label="Course information">
           <h4>Course</h4><ul><li>{c.code}</li></ul>
-          <h4>Term</h4><ul><li>Fall 2026</li></ul>
+          <h4>Term</h4><ul><li>{TERM}</li></ul>
           <h4>Where</h4><ul><li>{c.place}</li></ul>
           <h4>Instructors</h4><ul>{c.instructors.split(", ").map((n) => <li key={n}>{n}</li>)}</ul>
-          <h4>Deliverables</h4>
-          <ul>{sections.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.title.split(",")[0]}</a> {inGroup(s.group).length > 0 && <span className="cnt">{inGroup(s.group).length}</span>}</li>)}</ul>
-          <h4>Handouts</h4>
+          <h4>Student work</h4>
+          <ul>{sections.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.title.split(",")[0]}</a> {inSection(s).length > 0 && <span className="cnt">{inSection(s).length}</span>}</li>)}</ul>
+          {sections.some((s) => s.files.length > 0) && <h4>Handouts</h4>}
           <ul>{sections.flatMap((s) => s.files).map((f) => <li key={f.href}><a href={ext(f.href)} target="_blank" rel="noopener">{f.text.replace(" (PDF)", "")}</a></li>)}</ul>
         </aside>
       </div>

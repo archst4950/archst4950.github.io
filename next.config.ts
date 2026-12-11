@@ -1,8 +1,8 @@
 import type { NextConfig } from "next";
 
-// Served from amanjayedi.com/digital-fabrication-fall-2026/ (GitHub Pages project site).
-// Set NEXT_PUBLIC_BASE_PATH="" to serve from a domain root instead.
-const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "/digital-fabrication-fall-2026";
+// Served from the organization site root (https://<org>.github.io/).
+// Set NEXT_PUBLIC_BASE_PATH="/<repo>" to serve from a project path instead.
+const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 process.env.NEXT_PUBLIC_BASE_PATH = base;
 
 const nextConfig: NextConfig = {
