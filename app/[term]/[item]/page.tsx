@@ -2,21 +2,24 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Work } from "@/content/teaching";
-import { course as c, sections, pages, inSection, work, TERM, TERM_SLUG, u } from "@/lib/site";
+import { course as c, terms, termBy, u, type Term } from "@/lib/site";
 import WorkView from "@/components/WorkView";
 
 export function generateStaticParams() {
-  return [...sections.map((s) => s.id), ...pages.map((w) => w.slug!)].map((item) => ({ term: TERM_SLUG, item }));
+  return terms.flatMap((t) => [...t.sections.map((s) => s.id), ...t.pages.map((w) => w.slug!)].map((item) => ({ term: t.slug, item })));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ item: string }> }): Promise<Metadata> {
-  const { item } = await params;
+export async function generateMetadata({ params }: { params: Promise<{ term: string; item: string }> }): Promise<Metadata> {
+  const { term, item } = await params;
+  const t = termBy(term)!;
+  const sections = t.sections, pages = t.pages, TERM = t.term;
   const s = sections.find((x) => x.id === item);
   const w = pages.find((x) => x.slug === item);
   return { title: s ? s.nav ?? s.title : w ? w.project.split(":")[0] : TERM, description: s?.short ?? w?.desc };
 }
 
-function Row({ w }: { w: Work }) {
+function Row({ w, t }: { w: Work; t: Term }) {
+  const TERM_SLUG = t.slug;
   const href = w.slug ? `/${TERM_SLUG}/${w.slug}/` : "#boards";
   const img = w.cover ? u(w.cover) : w.pages ? u(`/img/page-${w.pages[0]}.jpg`) : null;
   return (
@@ -34,9 +37,12 @@ function Row({ w }: { w: Work }) {
   );
 }
 
-export default async function Item({ params }: { params: Promise<{ item: string }> }) {
-  const { item } = await params;
-  if (pages.some((w) => w.slug === item)) return <WorkView work={item} />;
+export default async function Item({ params }: { params: Promise<{ term: string; item: string }> }) {
+  const { term, item } = await params;
+  const t = termBy(term);
+  if (!t) notFound();
+  const { sections, pages, inSection, term: TERM, slug: TERM_SLUG } = t;
+  if (pages.some((w) => w.slug === item)) return <WorkView t={t} work={item} />;
   const i = sections.findIndex((x) => x.id === item);
   if (i < 0) notFound();
   const s = sections[i];
@@ -55,7 +61,7 @@ export default async function Item({ params }: { params: Promise<{ item: string 
           {list.length > 0 && (
             <table className="tbl work">
               <thead><tr><th className="hide-s"></th><th>Project</th><th className="hide-s">Students</th><th className="n">Files</th></tr></thead>
-              <tbody>{list.map((w) => <Row key={w.project} w={w} />)}</tbody>
+              <tbody>{list.map((w) => <Row key={w.project} w={w} t={t} />)}</tbody>
             </table>
           )}
           {boards.map((w) => (

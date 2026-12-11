@@ -3,10 +3,10 @@ import Link from "next/link";
 import "@fontsource-variable/inter-tight";
 import "@fontsource-variable/inter";
 import "./globals.css";
-import { site, course, TERM, TERM_SLUG } from "@/lib/site";
+import { site, course, terms } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { default: `${course.title}, ${site.term}`, template: `%s · ${site.short}, ${site.term}` },
+  title: { default: course.title, template: `%s · ${site.short}` },
   description: site.description,
 };
 
@@ -22,10 +22,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <header className="site">
             <span className="cross l" aria-hidden>+</span>
             <span className="cross r" aria-hidden>+</span>
-            <Link className="name" href="/">{site.short}<small>{course.code}, {site.term}</small></Link>
+            <Link className="name" href="/">{site.short}<small>{course.code}</small></Link>
             <nav className="tabs" aria-label="Main">
               <Link href="/">Overview</Link>
-              <Link href={`/${TERM_SLUG}/`}>{TERM}</Link>
+              {terms.map((t) => <Link key={t.slug} href={`/${t.slug}/`}>{t.term}</Link>)}
             </nav>
           </header>
           <div className="rule" />

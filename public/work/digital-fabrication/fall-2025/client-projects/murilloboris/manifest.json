@@ -1,0 +1,71 @@
+{
+ "files": [
+  {
+   "path": "2025-12-03-fabrication-08-finalproject-extended-BAKED.3dm",
+   "kind": "file",
+   "size": 23320638
+  },
+  {
+   "path": "2025-12-16-Tabloid-fabrication-FINAL.pdf",
+   "kind": "file",
+   "size": 1388816
+  },
+  {
+   "path": "Ar-more.mp4",
+   "kind": "video",
+   "size": 12987915
+  },
+  {
+   "path": "Grasshopper-rhino-armor-fabrication-08.jpg",
+   "kind": "image",
+   "size": 233727
+  },
+  {
+   "path": "IMG_3560.jpg",
+   "kind": "image",
+   "size": 76328
+  },
+  {
+   "path": "IMG_3564.jpg",
+   "kind": "image",
+   "size": 79986
+  },
+  {
+   "path": "IMG_3568.jpg",
+   "kind": "image",
+   "size": 77265
+  },
+  {
+   "path": "PRESENTATION-MURILLO-FABRICATION.mp4",
+   "kind": "video",
+   "size": 5079200
+  },
+  {
+   "path": "REALISTIC-MODEL-WITH-ARMOR.jpg",
+   "kind": "image",
+   "size": 37617
+  },
+  {
+   "path": "fabrication-08-FINALPROJECT-grasshopper-cont-sketch.jpg",
+   "kind": "image",
+   "size": 278107
+  },
+  {
+   "path": "fabrication-08-murillo-finalproject-grasshopper.stl",
+   "kind": "file",
+   "size": 29562184
+  },
+  {
+   "path": "just-armor-and-mannequin.png",
+   "kind": "image",
+   "size": 189363
+  }
+ ],
+ "omitted": [
+  {
+   "path": "(2025-12-16) Tabloid-fabrication-FINAL.indd",
+   "why": "source file for desktop software",
+   "size": 1789952
+  }
+ ]
+}

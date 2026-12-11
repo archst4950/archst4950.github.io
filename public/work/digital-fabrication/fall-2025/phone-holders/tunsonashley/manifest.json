@@ -1,0 +1,25 @@
+{
+ "files": [
+  {
+   "path": "30sec-video.mp4",
+   "kind": "video",
+   "size": 2837562
+  },
+  {
+   "path": "PHONE-CODE.jpg",
+   "kind": "image",
+   "size": 222034
+  },
+  {
+   "path": "Phne-Holder-solid.ai",
+   "kind": "file",
+   "size": 72833
+  },
+  {
+   "path": "Phone-Board.pdf",
+   "kind": "file",
+   "size": 2728831
+  }
+ ],
+ "omitted": []
+}

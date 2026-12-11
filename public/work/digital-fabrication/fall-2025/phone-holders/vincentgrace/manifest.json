@@ -1,0 +1,30 @@
+{
+ "files": [
+  {
+   "path": "IMG_0078.mp4",
+   "kind": "video",
+   "size": 3096060
+  },
+  {
+   "path": "IMG_0098.jpg",
+   "kind": "image",
+   "size": 224546
+  },
+  {
+   "path": "PHONE-HOLDER-1.3dm",
+   "kind": "file",
+   "size": 3986271
+  },
+  {
+   "path": "PHONE-HOLDER-1.gh",
+   "kind": "file",
+   "size": 71059
+  },
+  {
+   "path": "PHONE-HOLDER.ai",
+   "kind": "file",
+   "size": 1370495
+  }
+ ],
+ "omitted": []
+}

@@ -1,0 +1,30 @@
+{
+ "files": [
+  {
+   "path": "Magic-Movie-3.mp4",
+   "kind": "video",
+   "size": 3056514
+  },
+  {
+   "path": "Screenshot-2025-12-16-200344.png",
+   "kind": "image",
+   "size": 24928
+  },
+  {
+   "path": "Semester-Project-1.gh",
+   "kind": "file",
+   "size": 23287
+  },
+  {
+   "path": "Semester-Project-Poster.jpg",
+   "kind": "image",
+   "size": 99049
+  },
+  {
+   "path": "Semester-Project.3dm",
+   "kind": "file",
+   "size": 1256504
+  }
+ ],
+ "omitted": []
+}

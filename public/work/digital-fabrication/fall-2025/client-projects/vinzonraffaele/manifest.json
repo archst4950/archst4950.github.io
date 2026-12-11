@@ -1,0 +1,55 @@
+{
+ "files": [
+  {
+   "path": "Flux-Reception-Desk.png",
+   "kind": "image",
+   "size": 478990
+  },
+  {
+   "path": "My-Movie-1.mp4",
+   "kind": "video",
+   "size": 4061213
+  },
+  {
+   "path": "Reception-Desk-Grasshopper-IMG-Raffaele-Vinzon.jpg",
+   "kind": "image",
+   "size": 274480
+  },
+  {
+   "path": "Screenshot-2025-12-16-150351.png",
+   "kind": "image",
+   "size": 508748
+  },
+  {
+   "path": "Screenshot-2025-12-16-150431.png",
+   "kind": "image",
+   "size": 406415
+  },
+  {
+   "path": "Screenshot-2025-12-16-150524.png",
+   "kind": "image",
+   "size": 386285
+  },
+  {
+   "path": "Screenshot-2025-12-16-150702.png",
+   "kind": "image",
+   "size": 33455
+  },
+  {
+   "path": "Screenshot-2025-12-16-150723.png",
+   "kind": "image",
+   "size": 183605
+  },
+  {
+   "path": "Waffle-Reception-Grasshopper.gh",
+   "kind": "file",
+   "size": 83606
+  },
+  {
+   "path": "Waffle-Reception-Rhino-1.3dm",
+   "kind": "file",
+   "size": 1125754
+  }
+ ],
+ "omitted": []
+}

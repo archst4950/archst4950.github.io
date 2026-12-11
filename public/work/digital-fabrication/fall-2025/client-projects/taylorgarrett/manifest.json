@@ -1,0 +1,51 @@
+{
+ "files": [
+  {
+   "path": "CamScanner-12-16-2025-14.31_05.jpg",
+   "kind": "image",
+   "size": 138248
+  },
+  {
+   "path": "Fabrication_cutting_Garrett_T_12_16.mp4",
+   "kind": "video",
+   "size": 5574280
+  },
+  {
+   "path": "Final_Poster_Fab_Garrett_T_12_6.pdf",
+   "kind": "file",
+   "size": 908496
+  },
+  {
+   "path": "front_up_fab_GT_12_16.jpg",
+   "kind": "image",
+   "size": 231795
+  },
+  {
+   "path": "front_up_fab_GT_12_16_ortho.jpg",
+   "kind": "image",
+   "size": 298062
+  },
+  {
+   "path": "ortho_fab_GT_12_16.jpg",
+   "kind": "image",
+   "size": 317383
+  },
+  {
+   "path": "side_fab_GT_12_16.jpg",
+   "kind": "image",
+   "size": 278519
+  },
+  {
+   "path": "side_up_fab_GT_12_16.jpg",
+   "kind": "image",
+   "size": 263146
+  }
+ ],
+ "omitted": [
+  {
+   "path": "Final_Desk_organizer_fab_Garrett_T.indd",
+   "why": "source file for desktop software",
+   "size": 2584576
+  }
+ ]
+}

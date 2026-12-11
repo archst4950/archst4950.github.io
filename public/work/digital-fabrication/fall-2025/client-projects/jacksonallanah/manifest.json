@@ -1,0 +1,30 @@
+{
+ "files": [
+  {
+   "path": "LAMP.mp4",
+   "kind": "video",
+   "size": 3345910
+  },
+  {
+   "path": "PARAMETRICLAMP-1.gh",
+   "kind": "file",
+   "size": 20985
+  },
+  {
+   "path": "PARAMETRICLAMP-1.gh.3dm",
+   "kind": "file",
+   "size": 51131954
+  },
+  {
+   "path": "PARAMETRICLAMP.jpg",
+   "kind": "image",
+   "size": 118354
+  },
+  {
+   "path": "PARAMETRICLAMPPOSTER.pdf",
+   "kind": "file",
+   "size": 314514
+  }
+ ],
+ "omitted": []
+}

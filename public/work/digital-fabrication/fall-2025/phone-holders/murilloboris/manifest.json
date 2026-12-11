@@ -1,0 +1,46 @@
+{
+ "files": [
+  {
+   "path": "IMG_2885.jpg",
+   "kind": "image",
+   "size": 379926
+  },
+  {
+   "path": "Mu-Cellphone.mp4",
+   "kind": "video",
+   "size": 2834130
+  },
+  {
+   "path": "Tabloid-fabrication-cellphone-holder.pdf",
+   "kind": "file",
+   "size": 1740191
+  },
+  {
+   "path": "fabrication-04-cellphoneholder-cont-baked.3dm",
+   "kind": "file",
+   "size": 385920
+  },
+  {
+   "path": "fabrication-04-cellphoneholder-cont-sketch.gh",
+   "kind": "file",
+   "size": 45413
+  },
+  {
+   "path": "fabrication-04-cellphoneholder-cont-sketch.jpg",
+   "kind": "image",
+   "size": 221537
+  },
+  {
+   "path": "prefabrication-cellphoneholder-32x18.ai",
+   "kind": "file",
+   "size": 482459
+  }
+ ],
+ "omitted": [
+  {
+   "path": "Tabloid-fabrication-cellphone-holder.indd",
+   "why": "source file for desktop software",
+   "size": 2134016
+  }
+ ]
+}

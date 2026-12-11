@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { shortName } from "@/content/teaching";
-import { course, pages, sectionOf, TERM, TERM_SLUG } from "@/lib/site";
+import { course, type Term } from "@/lib/site";
 import { readWork, fileUrl, size, ext } from "@/lib/work";
 
-function find(work: string) {
+function find(t: Term, work: string) {
   const c = course;
-  const list = pages;
+  const list = t.pages;
   const i = list.findIndex((w) => w.slug === work);
   return i >= 0 ? { c, w: list[i], prev: list[i - 1], next: list[i + 1] } : null;
 }
@@ -26,8 +26,9 @@ const cap = (p: string) => {
 // Show figures and photos first, data and source images last.
 const rank = (p: string) => (/cover/i.test(p) ? 0 : /05_poster|preview/i.test(p) ? 1 : /figure|pod_pictures|pages/i.test(p) ? 2 : /assembly|process/i.test(p) ? 3 : /dashboard|screenshot/i.test(p) ? 4 : 5);
 
-export default function WorkView({ work }: { work: string }) {
-  const f = find(work);
+export default function WorkView({ t, work }: { t: Term; work: string }) {
+  const f = find(t, work);
+  const TERM = t.term, TERM_SLUG = t.slug, sectionOf = t.sectionOf;
   if (!f || !f.w.folder) notFound();
   const { c, w, prev, next } = f;
   const d = readWork(w.folder!);

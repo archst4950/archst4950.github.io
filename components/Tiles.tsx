@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { tiles, u } from "@/lib/site";
+import { u, type Tile } from "@/lib/site";
 
-export default function Tiles() {
+export default function Tiles({ tiles }: { tiles: Tile[] }) {
   return (
     <div className="grid">
       {tiles.map((t) => (
