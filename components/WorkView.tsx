@@ -1,25 +1,14 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { shortName } from "@/content/teaching";
-import { course, pages, u, sectionOf, TERM } from "@/lib/site";
+import { course, pages, sectionOf, TERM, TERM_SLUG } from "@/lib/site";
 import { readWork, fileUrl, size, ext } from "@/lib/work";
-
-export function generateStaticParams() {
-  return pages.map((w) => ({ work: w.slug! }));
-}
 
 function find(work: string) {
   const c = course;
   const list = pages;
   const i = list.findIndex((w) => w.slug === work);
   return i >= 0 ? { c, w: list[i], prev: list[i - 1], next: list[i + 1] } : null;
-}
-
-export async function generateMetadata({ params }: { params: Promise<{ work: string }> }): Promise<Metadata> {
-  const { work } = await params;
-  const f = find(work);
-  return f ? { title: f.w.project.split(":")[0], description: f.w.desc, openGraph: { images: f.w.cover ? [u(f.w.cover)] : [] } } : {};
 }
 
 // Folder names like "04_Figures" or "pod_pictures" read as "Figures", "Pod pictures".
@@ -37,8 +26,7 @@ const cap = (p: string) => {
 // Show figures and photos first, data and source images last.
 const rank = (p: string) => (/cover/i.test(p) ? 0 : /05_poster|preview/i.test(p) ? 1 : /figure|pod_pictures|pages/i.test(p) ? 2 : /assembly|process/i.test(p) ? 3 : /dashboard|screenshot/i.test(p) ? 4 : 5);
 
-export default async function Page({ params }: { params: Promise<{ work: string }> }) {
-  const { work } = await params;
+export default function WorkView({ work }: { work: string }) {
   const f = find(work);
   if (!f || !f.w.folder) notFound();
   const { c, w, prev, next } = f;
@@ -52,7 +40,7 @@ export default async function Page({ params }: { params: Promise<{ work: string 
   const rest = images.filter((_, k) => k !== li);
   return (
     <>
-      <div className="crumb"><Link href="/">{TERM}</Link> / <Link href={`/#${sectionOf(w).id}`}>{sectionOf(w).nav ?? sectionOf(w).title}</Link> / <b>{shortName(w)}</b></div>
+      <div className="crumb"><Link href={`/${TERM_SLUG}/`}>{TERM}</Link> / {sectionOf(w) && <><Link href={`/${TERM_SLUG}/${sectionOf(w)!.id}/`}>{sectionOf(w)!.nav ?? sectionOf(w)!.title}</Link> / </>}<b>{shortName(w)}</b></div>
       <div className="entry course">
         <article>
           <h1>{w.project}</h1>
@@ -115,8 +103,8 @@ export default async function Page({ params }: { params: Promise<{ work: string 
       </div>
       <div className="rule" />
       <div className="pager">
-        {prev ? <Link href={`/${prev.slug}/`}>Previous<b>{shortName(prev)}</b></Link> : <span />}
-        {next ? <Link href={`/${next.slug}/`} style={{ textAlign: "right" }}>Next<b>{shortName(next)}</b></Link> : <span />}
+        {prev ? <Link href={`/${TERM_SLUG}/${prev.slug}/`}>Previous<b>{shortName(prev)}</b></Link> : <span />}
+        {next ? <Link href={`/${TERM_SLUG}/${next.slug}/`} style={{ textAlign: "right" }}>Next<b>{shortName(next)}</b></Link> : <span />}
       </div>
     </>
   );

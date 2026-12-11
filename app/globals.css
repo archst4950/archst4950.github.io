@@ -182,3 +182,5 @@ details.folder summary { font-size: 14.5px; }
 .tbl.work tr.grp b { font: 500 14.5px var(--display); }
 .info .cnt { color: var(--mute); font-size: 12.5px; }
 .name small span { display: block; margin-top: 3px; font: 500 10.5px/1.4 var(--display); letter-spacing: .09em; text-transform: uppercase; color: var(--accent); }
+.card .blank { width: 150px; height: 150px; border-radius: 50%; display: block; box-shadow: 0 0 0 1px #d4d4cf; background: #fff; }
+.term-h { font: 400 clamp(20px, 2vw, 25px)/1.35 var(--display); margin: 40px 0 0; }
