@@ -247,7 +247,7 @@ export const courses: Course[] = [
         project: "Sensor pod 01: SPD",
         students: "Maddy Blust, Alyssa Hanenkratt",
         desc: "A layered box enclosure printed in rainbow filament, developed from hand sketches and tapered studies in Rhino, with the build documented in photos, process videos and a final video." },
-      { slug: "pod-02", group: "Pocket Sensor Pod", lead: "pod_pictures/Pod-Picture.png", folder: "digital-fabrication/fall-2026/pod-02", cover: "/work/digital-fabrication/fall-2026/pod-02/cover.jpg", term: "Fall 2026",
+      { slug: "pod-02", group: "Pocket Sensor Pod", lead: "pod_pictures/Pod-Picture.jpg", folder: "digital-fabrication/fall-2026/pod-02", cover: "/work/digital-fabrication/fall-2026/pod-02/cover.jpg", term: "Fall 2026",
         project: "Sensor pod 02: Eureka",
         students: "Erik Wagner, Ellery Miller",
         desc: "A two-part enclosure joined by a wire channel neck with a shock mount: the Raspberry Pi, battery and GPS sit in the lower pod, and the cameras and light sensor in the upper pod." },
