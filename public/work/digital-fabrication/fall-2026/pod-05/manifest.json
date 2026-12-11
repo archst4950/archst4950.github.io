@@ -1,0 +1,183 @@
+{
+ "files": [
+  {
+   "path": "3dfiles/Gcodes/bb.gcode.3mf",
+   "kind": "file",
+   "size": 526062
+  },
+  {
+   "path": "3dfiles/Gcodes/body.gcode.3mf",
+   "kind": "file",
+   "size": 5346635
+  },
+  {
+   "path": "3dfiles/Gcodes/door-final.gcode.3mf",
+   "kind": "file",
+   "size": 1985808
+  },
+  {
+   "path": "3dfiles/Gcodes/eye-cover.gcode.3mf",
+   "kind": "file",
+   "size": 103952
+  },
+  {
+   "path": "3dfiles/Gcodes/eye-final.gcode.3mf",
+   "kind": "file",
+   "size": 3446808
+  },
+  {
+   "path": "3dfiles/Gcodes/side-cover.gcode.3mf",
+   "kind": "file",
+   "size": 69105
+  },
+  {
+   "path": "3dfiles/STL/body.stl",
+   "kind": "file",
+   "size": 1790884
+  },
+  {
+   "path": "3dfiles/STL/door-final.stl",
+   "kind": "file",
+   "size": 670684
+  },
+  {
+   "path": "3dfiles/STL/eye-cover.stl",
+   "kind": "file",
+   "size": 44784
+  },
+  {
+   "path": "3dfiles/STL/eye-final.stl",
+   "kind": "file",
+   "size": 693384
+  },
+  {
+   "path": "3dfiles/STL/side-cover.stl",
+   "kind": "file",
+   "size": 31084
+  },
+  {
+   "path": "3dfiles/newPIP-En-1.gh",
+   "kind": "file",
+   "size": 53638
+  },
+  {
+   "path": "assembly_pictures/IMG_1166.jpg",
+   "kind": "image",
+   "size": 28721
+  },
+  {
+   "path": "assembly_pictures/IMG_1167.jpg",
+   "kind": "image",
+   "size": 151377
+  },
+  {
+   "path": "assembly_pictures/IMG_1169.jpg",
+   "kind": "image",
+   "size": 182539
+  },
+  {
+   "path": "docs/Pod5_Assembly.docx",
+   "kind": "file",
+   "size": 15137
+  },
+  {
+   "path": "docs/Pod5_Assembly.pdf",
+   "kind": "file",
+   "size": 38548,
+   "note": "PDF of Pod5_Assembly.docx"
+  },
+  {
+   "path": "docs/Pod5_Run.docx",
+   "kind": "file",
+   "size": 14916
+  },
+  {
+   "path": "docs/Pod5_Run.pdf",
+   "kind": "file",
+   "size": 28865,
+   "note": "PDF of Pod5_Run.docx"
+  },
+  {
+   "path": "docs/Pod5_ToolsAndMaterials.docx",
+   "kind": "file",
+   "size": 19465
+  },
+  {
+   "path": "docs/Pod5_ToolsAndMaterials.pdf",
+   "kind": "file",
+   "size": 82158,
+   "note": "PDF of Pod5_ToolsAndMaterials.docx"
+  },
+  {
+   "path": "final_video/final_video.mp4",
+   "kind": "video",
+   "size": 3398075
+  },
+  {
+   "path": "pod_pictures/20261109_125853-1.jpg",
+   "kind": "image",
+   "size": 412509
+  },
+  {
+   "path": "pod_pictures/IMG_1129.jpg",
+   "kind": "image",
+   "size": 130855
+  },
+  {
+   "path": "pod_pictures/IMG_1132.jpg",
+   "kind": "image",
+   "size": 118797
+  },
+  {
+   "path": "pod_pictures/IMG_1138.jpg",
+   "kind": "image",
+   "size": 18821
+  },
+  {
+   "path": "pod_pictures/IMG_1145.jpg",
+   "kind": "image",
+   "size": 23923
+  },
+  {
+   "path": "pod_pictures/IMG_1156.jpg",
+   "kind": "image",
+   "size": 23124
+  },
+  {
+   "path": "pod_pictures/IMG_1174.jpg",
+   "kind": "image",
+   "size": 135890
+  },
+  {
+   "path": "pod_pictures/IMG_1175.jpg",
+   "kind": "image",
+   "size": 21901
+  },
+  {
+   "path": "pod_pictures/IMG_1177.jpg",
+   "kind": "image",
+   "size": 22347
+  },
+  {
+   "path": "process_pictures/1000087233.jpg",
+   "kind": "image",
+   "size": 378309
+  },
+  {
+   "path": "process_pictures/20261104_221110.jpg",
+   "kind": "image",
+   "size": 330239
+  },
+  {
+   "path": "process_pictures/20261105_064813.jpg",
+   "kind": "image",
+   "size": 216431
+  },
+  {
+   "path": "process_pictures/20261105_095007.jpg",
+   "kind": "image",
+   "size": 250989
+  }
+ ],
+ "omitted": []
+}

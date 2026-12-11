@@ -1,0 +1,170 @@
+{
+ "files": [
+  {
+   "path": "final_video/SPD-Blust_Hanenkratt.mp4",
+   "kind": "video",
+   "size": 2036352
+  },
+  {
+   "path": "photos/IMG_9549.jpg",
+   "kind": "image",
+   "size": 72689
+  },
+  {
+   "path": "photos/IMG_9550.jpg",
+   "kind": "image",
+   "size": 111914
+  },
+  {
+   "path": "photos/IMG_9571.jpg",
+   "kind": "image",
+   "size": 302145
+  },
+  {
+   "path": "photos/IMG_9572.jpg",
+   "kind": "image",
+   "size": 354027
+  },
+  {
+   "path": "photos/IMG_9575.jpg",
+   "kind": "image",
+   "size": 73481
+  },
+  {
+   "path": "photos/IMG_9577.jpg",
+   "kind": "image",
+   "size": 100377
+  },
+  {
+   "path": "photos/IMG_9578.jpg",
+   "kind": "image",
+   "size": 103230
+  },
+  {
+   "path": "photos/IMG_9579.jpg",
+   "kind": "image",
+   "size": 113993
+  },
+  {
+   "path": "photos/IMG_9634.jpg",
+   "kind": "image",
+   "size": 393346
+  },
+  {
+   "path": "photos/IMG_9642.jpg",
+   "kind": "image",
+   "size": 83483
+  },
+  {
+   "path": "photos/IMG_9652.jpg",
+   "kind": "image",
+   "size": 477242
+  },
+  {
+   "path": "photos/IMG_9653.jpg",
+   "kind": "image",
+   "size": 350329
+  },
+  {
+   "path": "photos/IMG_9654.jpg",
+   "kind": "image",
+   "size": 401264
+  },
+  {
+   "path": "photos/IMG_9655.jpg",
+   "kind": "image",
+   "size": 286124
+  },
+  {
+   "path": "photos/IMG_9657.jpg",
+   "kind": "image",
+   "size": 126715
+  },
+  {
+   "path": "photos/IMG_9658.jpg",
+   "kind": "image",
+   "size": 96059
+  },
+  {
+   "path": "photos/IMG_9659.jpg",
+   "kind": "image",
+   "size": 121001
+  },
+  {
+   "path": "photos/IMG_9661.jpg",
+   "kind": "image",
+   "size": 159119
+  },
+  {
+   "path": "photos/IMG_9664.jpg",
+   "kind": "image",
+   "size": 104124
+  },
+  {
+   "path": "photos/IMG_9665.jpg",
+   "kind": "image",
+   "size": 135325
+  },
+  {
+   "path": "photos/IMG_9667.jpg",
+   "kind": "image",
+   "size": 108643
+  },
+  {
+   "path": "process_videos/IMG_9569.mp4",
+   "kind": "video",
+   "size": 17912120
+  },
+  {
+   "path": "process_videos/IMG_9570.mp4",
+   "kind": "video",
+   "size": 14280736
+  },
+  {
+   "path": "process_videos/IMG_9648.mp4",
+   "kind": "video",
+   "size": 1268387
+  },
+  {
+   "path": "process_videos/IMG_9649.mp4",
+   "kind": "video",
+   "size": 6098872
+  },
+  {
+   "path": "process_videos/IMG_9650.mp4",
+   "kind": "video",
+   "size": 510611
+  },
+  {
+   "path": "screenshots/Screenshot-2026-10-20-132406.png",
+   "kind": "image",
+   "size": 83676
+  },
+  {
+   "path": "screenshots/Screenshot-2026-10-21-185812.png",
+   "kind": "image",
+   "size": 44245
+  },
+  {
+   "path": "screenshots/Screenshot-2026-10-21-185823.png",
+   "kind": "image",
+   "size": 36620
+  },
+  {
+   "path": "screenshots/Screenshot-2026-10-21-185830.png",
+   "kind": "image",
+   "size": 35546
+  },
+  {
+   "path": "screenshots/Screenshot-2026-11-05-133911.jpg",
+   "kind": "image",
+   "size": 216767
+  },
+  {
+   "path": "screenshots/Screenshot-2026-11-05-133941.jpg",
+   "kind": "image",
+   "size": 108770
+  }
+ ],
+ "omitted": []
+}

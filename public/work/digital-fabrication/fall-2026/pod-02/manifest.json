@@ -1,0 +1,85 @@
+{
+ "files": [
+  {
+   "path": "3dfiles/Final-Version.3dm",
+   "kind": "file",
+   "size": 9579151
+  },
+  {
+   "path": "3dfiles/instructions-for-aman.3dm",
+   "kind": "file",
+   "size": 9711536
+  },
+  {
+   "path": "assembly_pictures/Screenshot-2026-11-13-215521.png",
+   "kind": "image",
+   "size": 484029
+  },
+  {
+   "path": "assembly_pictures/Screenshot-2026-11-13-215551.png",
+   "kind": "image",
+   "size": 566868
+  },
+  {
+   "path": "assembly_pictures/process-photo-1.png",
+   "kind": "image",
+   "size": 513952
+  },
+  {
+   "path": "assembly_pictures/process-photo-3.png",
+   "kind": "image",
+   "size": 418325
+  },
+  {
+   "path": "docs/Instructions-for-sensor-pod.pdf",
+   "kind": "file",
+   "size": 48796
+  },
+  {
+   "path": "docs/Pod2_Assembly.pdf",
+   "kind": "file",
+   "size": 134036
+  },
+  {
+   "path": "docs/Pod2_Run.pdf",
+   "kind": "file",
+   "size": 114912
+  },
+  {
+   "path": "docs/Pod2_ToolsAndMaterials.pdf",
+   "kind": "file",
+   "size": 148106
+  },
+  {
+   "path": "final_video/Eureka-Video.mp4",
+   "kind": "video",
+   "size": 10249282
+  },
+  {
+   "path": "pod_pictures/1.png",
+   "kind": "image",
+   "size": 535375
+  },
+  {
+   "path": "pod_pictures/2.png",
+   "kind": "image",
+   "size": 144608
+  },
+  {
+   "path": "pod_pictures/Pod-Picture.png",
+   "kind": "image",
+   "size": 162279
+  },
+  {
+   "path": "process_pictures/Screenshot-2026-11-13-215551.png",
+   "kind": "image",
+   "size": 566868
+  },
+  {
+   "path": "process_pictures/process-photo-1.png",
+   "kind": "image",
+   "size": 513952
+  }
+ ],
+ "omitted": []
+}

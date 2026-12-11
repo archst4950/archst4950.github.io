@@ -1,0 +1,40 @@
+{
+ "files": [
+  {
+   "path": "Canvas-at-05-49-19.png",
+   "kind": "image",
+   "size": 49709
+  },
+  {
+   "path": "Ellery_Miller_Card-Holder.3dm",
+   "kind": "file",
+   "size": 698218
+  },
+  {
+   "path": "Parametric_BisCardHOLDER_Final.pdf",
+   "kind": "file",
+   "size": 5766686
+  },
+  {
+   "path": "Parametric_BisCard_FINAL.pdf",
+   "kind": "file",
+   "size": 5285074
+  },
+  {
+   "path": "Parametric_Business-Card-holder-script.gh",
+   "kind": "file",
+   "size": 64545
+  },
+  {
+   "path": "card-holder-render.pdf",
+   "kind": "file",
+   "size": 165230
+  },
+  {
+   "path": "card-holder-sketch.pdf",
+   "kind": "file",
+   "size": 1874557
+  }
+ ],
+ "omitted": []
+}

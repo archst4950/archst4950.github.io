@@ -1,0 +1,41 @@
+{
+ "files": [
+  {
+   "path": "Business-Card-HolderProject-PRINT3.stl",
+   "kind": "file",
+   "size": 185484
+  },
+  {
+   "path": "Final-Business-Card-Design.ai",
+   "kind": "file",
+   "size": 151423
+  },
+  {
+   "path": "Final-Business-Card-Holder-V2.gh",
+   "kind": "file",
+   "size": 53265
+  },
+  {
+   "path": "Final-Business-Card-Holder.3dm",
+   "kind": "file",
+   "size": 47269
+  },
+  {
+   "path": "Final-Business-Card-Holder.gh",
+   "kind": "file",
+   "size": 47388
+  },
+  {
+   "path": "Images.pdf",
+   "kind": "file",
+   "size": 208923
+  }
+ ],
+ "omitted": [
+  {
+   "path": "Project 1 Poster.indd",
+   "why": "source file for desktop software",
+   "size": 213753856
+  }
+ ]
+}

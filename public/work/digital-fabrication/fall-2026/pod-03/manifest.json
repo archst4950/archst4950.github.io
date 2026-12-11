@@ -1,0 +1,218 @@
+{
+ "files": [
+  {
+   "path": "3dfiles/G03-BARBIE-HAUS-SENSOR-POD.3dm",
+   "kind": "file",
+   "size": 55424996
+  },
+  {
+   "path": "assembly_pictures/image-20261106-011222-741a2408_2577.jpg",
+   "kind": "image",
+   "size": 271156
+  },
+  {
+   "path": "assembly_pictures/image-20261106-011312-f1cd4f3e_0478.jpg",
+   "kind": "image",
+   "size": 347837
+  },
+  {
+   "path": "assembly_pictures/image-20261106-030758-07eb0c7b_1413.jpg",
+   "kind": "image",
+   "size": 236240
+  },
+  {
+   "path": "assembly_pictures/image-20261106-033734-5c1732ff_9836.jpg",
+   "kind": "image",
+   "size": 355751
+  },
+  {
+   "path": "docs/Pod3_Assembly.docx",
+   "kind": "file",
+   "size": 29828
+  },
+  {
+   "path": "docs/Pod3_Assembly.pdf",
+   "kind": "file",
+   "size": 55336,
+   "note": "PDF of Pod3_Assembly.docx"
+  },
+  {
+   "path": "docs/Pod3_Run.docx",
+   "kind": "file",
+   "size": 27191
+  },
+  {
+   "path": "docs/Pod3_Run.pdf",
+   "kind": "file",
+   "size": 41905,
+   "note": "PDF of Pod3_Run.docx"
+  },
+  {
+   "path": "docs/Pod3_ToolsAndMaterials.docx",
+   "kind": "file",
+   "size": 31515
+  },
+  {
+   "path": "docs/Pod3_ToolsAndMaterials.pdf",
+   "kind": "file",
+   "size": 78866,
+   "note": "PDF of Pod3_ToolsAndMaterials.docx"
+  },
+  {
+   "path": "final_video/Barbi-Haus-Movie.mp4",
+   "kind": "video",
+   "size": 7346570
+  },
+  {
+   "path": "pod_pictures/Pod-White-Background.jpg",
+   "kind": "image",
+   "size": 69100
+  },
+  {
+   "path": "pod_pictures/image-20261106-030804-fd0fbde0_7212.jpg",
+   "kind": "image",
+   "size": 284241
+  },
+  {
+   "path": "pod_pictures/image-20261106-033734-c363e12d_9383.jpg",
+   "kind": "image",
+   "size": 355751
+  },
+  {
+   "path": "process_pictures/image-20261012-181012-a074760e_8657.jpg",
+   "kind": "image",
+   "size": 221301
+  },
+  {
+   "path": "process_pictures/image-20261103-151507-2f9dd5b6_8239.jpg",
+   "kind": "image",
+   "size": 337752
+  },
+  {
+   "path": "process_pictures/image-20261103-184516-9b0f47f3_8230.jpg",
+   "kind": "image",
+   "size": 413516
+  },
+  {
+   "path": "process_pictures/image-20261103-184522-b613f2ee_7867.jpg",
+   "kind": "image",
+   "size": 398090
+  },
+  {
+   "path": "process_pictures/image-20261103-184531-7f3a0841_6794.jpg",
+   "kind": "image",
+   "size": 415263
+  },
+  {
+   "path": "process_pictures/image-20261103-185520-1300be8c_6977.jpg",
+   "kind": "image",
+   "size": 229964
+  },
+  {
+   "path": "process_pictures/image-20261103-185530-d9223508_8256.jpg",
+   "kind": "image",
+   "size": 152714
+  },
+  {
+   "path": "process_pictures/image-20261103-185548-6a842940_6555.jpg",
+   "kind": "image",
+   "size": 201164
+  },
+  {
+   "path": "process_pictures/image-20261103-185602-e3d10c34_9111.jpg",
+   "kind": "image",
+   "size": 200839
+  },
+  {
+   "path": "process_pictures/image-20261103-185611-56cc41ed_0117.jpg",
+   "kind": "image",
+   "size": 267969
+  },
+  {
+   "path": "process_pictures/image-20261103-185618-d393e37f_5121.jpg",
+   "kind": "image",
+   "size": 150706
+  },
+  {
+   "path": "process_pictures/image-20261103-185627-8d50b353_6164.jpg",
+   "kind": "image",
+   "size": 238483
+  },
+  {
+   "path": "process_pictures/image-20261103-185634-7e8d1dfa_2160.jpg",
+   "kind": "image",
+   "size": 273088
+  },
+  {
+   "path": "process_pictures/image-20261103-185639-ce3e8632_2903.jpg",
+   "kind": "image",
+   "size": 196289
+  },
+  {
+   "path": "process_pictures/image-20261103-185651-7ea07324_5627.jpg",
+   "kind": "image",
+   "size": 280481
+  },
+  {
+   "path": "process_pictures/image-20261103-185713-bd429d14_8991.jpg",
+   "kind": "image",
+   "size": 296704
+  },
+  {
+   "path": "process_pictures/image-20261103-185723-eea69f44_6578.jpg",
+   "kind": "image",
+   "size": 174454
+  },
+  {
+   "path": "process_videos/Acrylic-Laser-Cutting.mp4",
+   "kind": "video",
+   "size": 1986228
+  },
+  {
+   "path": "process_videos/Assembly-1.mp4",
+   "kind": "video",
+   "size": 1390106
+  },
+  {
+   "path": "process_videos/Print-Timelapse.mp4",
+   "kind": "video",
+   "size": 3265673
+  },
+  {
+   "path": "process_videos/pink-print-video-1.mp4",
+   "kind": "video",
+   "size": 750873
+  },
+  {
+   "path": "process_videos/pink-print-video-2.mp4",
+   "kind": "video",
+   "size": 1606554
+  },
+  {
+   "path": "process_videos/video-20261027-183654-dcbb3835_8832.mp4",
+   "kind": "video",
+   "size": 911399
+  },
+  {
+   "path": "process_videos/video-20261102-233735-2262a3dd_4198.mp4",
+   "kind": "video",
+   "size": 1366704
+  },
+  {
+   "path": "process_videos/video-20261103-000946-d6f696d0_1069.mp4",
+   "kind": "video",
+   "size": 1159616
+  },
+  {
+   "path": "process_videos/video-20261106-030933-93d7703a_4701-1.mp4",
+   "kind": "video",
+   "size": 738274
+  },
+  {
+   "path": "process_videos/video-20261106-034027-6a717309_5623.mp4",
+   "kind": "video",
+   "size": 2252548
+  }
+ ],
+ "omitted": []
+}

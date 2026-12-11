@@ -1,0 +1,178 @@
+{
+ "files": [
+  {
+   "path": "3dfiles/ORIGINAL-FILES.stl",
+   "kind": "file",
+   "size": 1494384
+  },
+  {
+   "path": "3dfiles/Top-and-Base-Disc.stl",
+   "kind": "file",
+   "size": 930384
+  },
+  {
+   "path": "3dfiles/base-1-bottom.3mf",
+   "kind": "file",
+   "size": 2708178
+  },
+  {
+   "path": "3dfiles/base-2-bottom.3mf",
+   "kind": "file",
+   "size": 2901733
+  },
+  {
+   "path": "3dfiles/base-3-bottom.3mf",
+   "kind": "file",
+   "size": 2707736
+  },
+  {
+   "path": "3dfiles/base-4-bottom.3mf",
+   "kind": "file",
+   "size": 2707269
+  },
+  {
+   "path": "3dfiles/top-disc-2-bam.3mf",
+   "kind": "file",
+   "size": 73583
+  },
+  {
+   "path": "3dfiles/top-disc-3-bam.3mf",
+   "kind": "file",
+   "size": 75805
+  },
+  {
+   "path": "3dfiles/top-disc-4-bam.3mf",
+   "kind": "file",
+   "size": 104320
+  },
+  {
+   "path": "3dfiles/top-disc-split.3mf",
+   "kind": "file",
+   "size": 867256
+  },
+  {
+   "path": "assembly_pictures/processed-19A0942D-27B7-427D-9FD4-6B4D8B8CD65F.jpg",
+   "kind": "image",
+   "size": 259220
+  },
+  {
+   "path": "assembly_pictures/processed-52D34227-3902-416E-85D6-F53B823DDAEC.jpg",
+   "kind": "image",
+   "size": 314522
+  },
+  {
+   "path": "assembly_pictures/processed-BC6EA6BA-F6EC-4609-A552-387089677573.jpg",
+   "kind": "image",
+   "size": 228261
+  },
+  {
+   "path": "docs/Pod4_Assembly.docx",
+   "kind": "file",
+   "size": 2150088
+  },
+  {
+   "path": "docs/Pod4_Assembly.pdf",
+   "kind": "file",
+   "size": 49623,
+   "note": "PDF of Pod4_Assembly.docx"
+  },
+  {
+   "path": "docs/Pod4_Run.docx",
+   "kind": "file",
+   "size": 10044
+  },
+  {
+   "path": "docs/Pod4_Run.pdf",
+   "kind": "file",
+   "size": 39634,
+   "note": "PDF of Pod4_Run.docx"
+  },
+  {
+   "path": "docs/Pod4_ToolsAndMaterials.docx",
+   "kind": "file",
+   "size": 11302
+  },
+  {
+   "path": "docs/Pod4_ToolsAndMaterials.pdf",
+   "kind": "file",
+   "size": 60541,
+   "note": "PDF of Pod4_ToolsAndMaterials.docx"
+  },
+  {
+   "path": "final_video/PocketSensorPod.mp4",
+   "kind": "video",
+   "size": 18146947
+  },
+  {
+   "path": "pod_pictures/Final-Pod-2.jpg",
+   "kind": "image",
+   "size": 71876
+  },
+  {
+   "path": "pod_pictures/final-pod.jpg",
+   "kind": "image",
+   "size": 37774
+  },
+  {
+   "path": "process/AGTO1273.mp4",
+   "kind": "video",
+   "size": 4343458
+  },
+  {
+   "path": "process/IMG_1127.mp4",
+   "kind": "video",
+   "size": 7918361
+  },
+  {
+   "path": "process/IMG_1128.mp4",
+   "kind": "video",
+   "size": 7173449
+  },
+  {
+   "path": "process/IMG_1131.mp4",
+   "kind": "video",
+   "size": 5033376
+  },
+  {
+   "path": "process/IMG_1133.mp4",
+   "kind": "video",
+   "size": 4003653
+  },
+  {
+   "path": "process/IMG_1134.mp4",
+   "kind": "video",
+   "size": 3903872
+  },
+  {
+   "path": "process/SVVF9399.mp4",
+   "kind": "video",
+   "size": 282745
+  },
+  {
+   "path": "process/processed-227A49AA-9F2E-4491-A2C4-925C4D939D16.jpg",
+   "kind": "image",
+   "size": 230664
+  },
+  {
+   "path": "process/processed-7CE2818E-6DDC-4D71-9160-8C717C2E4A33.jpg",
+   "kind": "image",
+   "size": 506394
+  },
+  {
+   "path": "process/processed-B6A1EF1F-9F05-4E03-A7A2-B51BEF579FE4.jpg",
+   "kind": "image",
+   "size": 330323
+  },
+  {
+   "path": "process/processed-D3213EF2-0A4D-4D22-8FBF-3CE0FDB40914.jpg",
+   "kind": "image",
+   "size": 435465
+  },
+  {
+   "path": "process/video_2026-02-02_23-00-56.mp4",
+   "kind": "video",
+   "size": 2153388
+  }
+ ],
+ "omitted": []
+}

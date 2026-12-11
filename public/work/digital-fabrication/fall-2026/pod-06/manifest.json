@@ -1,0 +1,78 @@
+{
+ "files": [
+  {
+   "path": "3dfiles/sensorpod_2pieces_forprint.3dm",
+   "kind": "file",
+   "size": 2612400
+  },
+  {
+   "path": "3dfiles/sensorpod_mm.3dm",
+   "kind": "file",
+   "size": 31032800
+  },
+  {
+   "path": "assembly_pictures/IMG_3728-2.jpg",
+   "kind": "image",
+   "size": 161725
+  },
+  {
+   "path": "docs/Pod6_Assembly.docx",
+   "kind": "file",
+   "size": 15429
+  },
+  {
+   "path": "docs/Pod6_Assembly.pdf",
+   "kind": "file",
+   "size": 29337,
+   "note": "PDF of Pod6_Assembly.docx"
+  },
+  {
+   "path": "docs/Pod6_Run.docx",
+   "kind": "file",
+   "size": 53366
+  },
+  {
+   "path": "docs/Pod6_Run.pdf",
+   "kind": "file",
+   "size": 47647,
+   "note": "PDF of Pod6_Run.docx"
+  },
+  {
+   "path": "docs/Pod6_ToolsAndMaterials.docx",
+   "kind": "file",
+   "size": 17546
+  },
+  {
+   "path": "docs/Pod6_ToolsAndMaterials.pdf",
+   "kind": "file",
+   "size": 66795,
+   "note": "PDF of Pod6_ToolsAndMaterials.docx"
+  },
+  {
+   "path": "final_video/Final-Video.mp4",
+   "kind": "video",
+   "size": 15312229
+  },
+  {
+   "path": "pod_pictures/IMG_3728-2.jpg",
+   "kind": "image",
+   "size": 161725
+  },
+  {
+   "path": "pod_pictures/Pink-Raspberry-Camera-Enclosure.jpg",
+   "kind": "image",
+   "size": 85422
+  },
+  {
+   "path": "pod_pictures/WhatsApp-Image-2026-11-13-at-5.04.21-PM.jpg",
+   "kind": "image",
+   "size": 115577
+  },
+  {
+   "path": "pod_pictures/WhatsApp-Image-2026-11-13-at-5.04.33-PM-1.jpg",
+   "kind": "image",
+   "size": 120782
+  }
+ ],
+ "omitted": []
+}

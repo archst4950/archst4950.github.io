@@ -1,0 +1,51 @@
+{
+ "files": [
+  {
+   "path": "Barger_BusinessCard-1.png",
+   "kind": "image",
+   "size": 262432
+  },
+  {
+   "path": "Barger_BusinessCardHolder-1.3dm",
+   "kind": "file",
+   "size": 861413
+  },
+  {
+   "path": "Barger_BusinessCardHolder-1.gh",
+   "kind": "file",
+   "size": 52715
+  },
+  {
+   "path": "Barger_BusinessCardHolder-1.png",
+   "kind": "image",
+   "size": 278774
+  },
+  {
+   "path": "Barger_Grasshopper-Business-Card-1.gh",
+   "kind": "file",
+   "size": 57551
+  },
+  {
+   "path": "Business-Card-Holder-BACK-1.stlbak",
+   "kind": "file",
+   "size": 143734
+  },
+  {
+   "path": "Business-Card-Holder-BASE-1.stlbak",
+   "kind": "file",
+   "size": 63984
+  }
+ ],
+ "omitted": [
+  {
+   "path": "Barger_BusinessBoardPage1.psd",
+   "why": "source file for desktop software",
+   "size": 54721955
+  },
+  {
+   "path": "Barger_BusinessBoardPage2.psd",
+   "why": "source file for desktop software",
+   "size": 59253691
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "files": [
+  {
+   "path": "Harmon-Business-Card-Design.jpg",
+   "kind": "image",
+   "size": 222048
+  },
+  {
+   "path": "Harmon-Business-Card-Holder.3dm",
+   "kind": "file",
+   "size": 8954829
+  },
+  {
+   "path": "Harmon-Business-Card-Holder.gh",
+   "kind": "file",
+   "size": 35728
+  },
+  {
+   "path": "Harmon-Business-Card.ai",
+   "kind": "file",
+   "size": 717601
+  },
+  {
+   "path": "Harmon-Presentation-Board.pdf",
+   "kind": "file",
+   "size": 6023481
+  },
+  {
+   "path": "Harmon-card-base.stl",
+   "kind": "file",
+   "size": 9063984
+  }
+ ],
+ "omitted": []
+}

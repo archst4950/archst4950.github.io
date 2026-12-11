@@ -1,0 +1,36 @@
+{
+ "files": [
+  {
+   "path": "IMG_5148.jpg",
+   "kind": "image",
+   "size": 52695
+  },
+  {
+   "path": "Poster-Print-1.pdf",
+   "kind": "file",
+   "size": 2929440
+  },
+  {
+   "path": "WonderWall-Card.ai",
+   "kind": "file",
+   "size": 807840
+  },
+  {
+   "path": "wonderwallwall-shelf-rhhiono-1.3dm",
+   "kind": "file",
+   "size": 252304
+  },
+  {
+   "path": "wonderwallwall-shelf-rhhiono-1.stl",
+   "kind": "file",
+   "size": 100884
+  }
+ ],
+ "omitted": [
+  {
+   "path": "posterzs-1.indd",
+   "why": "source file for desktop software",
+   "size": 21147648
+  }
+ ]
+}

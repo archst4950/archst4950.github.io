@@ -1,0 +1,46 @@
+{
+ "files": [
+  {
+   "path": "1.-Combined-posters_Obidul.pdf",
+   "kind": "file",
+   "size": 4390538
+  },
+  {
+   "path": "2a.-Business-Card-Holder_Obidul.gh",
+   "kind": "file",
+   "size": 27423
+  },
+  {
+   "path": "2b.-Business-card_obidul.ai",
+   "kind": "file",
+   "size": 3153117
+  },
+  {
+   "path": "3a.-Screenshot-BCH-Design_Obidul.jpg",
+   "kind": "image",
+   "size": 239300
+  },
+  {
+   "path": "3b.-printing-video_Obidul.mp4",
+   "kind": "video",
+   "size": 1589531
+  },
+  {
+   "path": "3c.-Main-3D-printed-design_Obidul.jpg",
+   "kind": "image",
+   "size": 119895
+  },
+  {
+   "path": "5.-BCH-final_Obidul.stl",
+   "kind": "file",
+   "size": 6186784
+  }
+ ],
+ "omitted": [
+  {
+   "path": "4. Posters_obidul.indd",
+   "why": "source file for desktop software",
+   "size": 10444800
+  }
+ ]
+}
