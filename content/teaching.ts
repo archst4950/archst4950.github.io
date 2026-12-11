@@ -160,7 +160,7 @@ export const courses: Course[] = [
     code: "ARCHST 4950 / 7950",
     title: "Parametric Design and Digital Fabrication",
     terms: "Fall 2025 – Fall 2026",
-    place: "143 Stanley Hall, University of Missouri",
+    place: "TEAL Lab + FabLab, University of Missouri",
     instructors: "Debora Verniz, Jayedi Aman",
     institution: "University of Missouri",
     cover: "/img/covers/digital-fabrication.jpg",
