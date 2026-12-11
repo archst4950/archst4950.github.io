@@ -161,7 +161,7 @@ export const courses: Course[] = [
     title: "Parametric Design and Digital Fabrication",
     terms: "Fall 2025 – Fall 2026",
     place: "143 Stanley Hall, University of Missouri",
-    instructors: "Jayedi Aman, Debora Verniz",
+    instructors: "Debora Verniz, Jayedi Aman",
     institution: "University of Missouri",
     cover: "/img/covers/digital-fabrication.jpg",
     short: "Grasshopper, laser cutting and 3D printing, from a guided pet house to a project for a real client.",
