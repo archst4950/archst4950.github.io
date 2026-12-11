@@ -3,7 +3,6 @@ import Link from "next/link";
 import "@fontsource-variable/inter-tight";
 import "@fontsource-variable/inter";
 import "./globals.css";
-import { MAIN } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { default: "Parametric Design and Digital Fabrication, Fall 2026", template: "%s · Digital Fabrication, Fall 2026" },
@@ -27,7 +26,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/#card-holder">Card Holder</Link>
               <Link href="/#sensor-pod">Sensor Pod</Link>
               <Link href="/#neighborhood">Neighborhood</Link>
-              <a href={MAIN}>Jayedi Aman</a>
             </nav>
           </header>
           <div className="rule" />

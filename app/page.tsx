@@ -1,9 +1,8 @@
 import Link from "next/link";
-import { course as c, summary, sections, inGroup, work, u, MAIN } from "@/lib/site";
+import { course as c, summary, sections, inGroup, work, u } from "@/lib/site";
 import type { Work } from "@/content/teaching";
 
 const ext = (h: string) => (h.startsWith("/") ? u(h) : h);
-const related = (h: string) => (h.startsWith("/") ? MAIN + h : h);
 
 function Row({ w }: { w: Work }) {
   const href = w.slug ? `/${w.slug}/` : "#boards";
@@ -13,7 +12,6 @@ function Row({ w }: { w: Work }) {
       <td className="hide-s cv">{img && (w.slug ? <Link href={href} tabIndex={-1} aria-hidden="true"><img src={img} alt="" loading="lazy" /></Link> : <a href={href} tabIndex={-1} aria-hidden="true"><img src={img} alt="" loading="lazy" /></a>)}</td>
       <td>
         {w.slug ? <Link className="lnk" href={href}>{w.project}</Link> : <a className="lnk" href={href}>{w.project}</a>}
-        {w.link && <> · <a className="lnk" href={related(w.link.href)}>{w.link.text}</a></>}
         <span className="who">{w.students}</span>
         {w.desc && <span className="desc">{w.desc}</span>}
         {w.award && <span className="award">{w.award}</span>}
@@ -81,8 +79,6 @@ export default function Home() {
           <ul>{sections.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.title.split(",")[0]}</a> {inGroup(s.group).length > 0 && <span className="cnt">{inGroup(s.group).length}</span>}</li>)}</ul>
           <h4>Handouts</h4>
           <ul>{sections.flatMap((s) => s.files).map((f) => <li key={f.href}><a href={ext(f.href)} target="_blank" rel="noopener">{f.text.replace(" (PDF)", "")}</a></li>)}</ul>
-          <h4>More</h4>
-          <ul><li><a href={`${MAIN}/teaching/digital-fabrication/`}>All semesters of this course</a></li><li><a href={`${MAIN}/projects/pocket-sensor-pod/`}>Pocket Sensor Pod research</a></li></ul>
         </aside>
       </div>
     </>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { shortName } from "@/content/teaching";
-import { course, pages, u, MAIN } from "@/lib/site";
+import { course, pages, u } from "@/lib/site";
 import { readWork, fileUrl, size, ext } from "@/lib/work";
 
 export function generateStaticParams() {
@@ -111,7 +111,6 @@ export default async function Page({ params }: { params: Promise<{ work: string 
           <h4>{w.students.includes(",") ? "Students" : "Student"}</h4><ul>{w.students.split(", ").map((n) => <li key={n}>{n}</li>)}</ul>
           <h4>Instructors</h4><ul>{c.instructors.split(", ").map((n) => <li key={n}>{n}</li>)}</ul>
           {keyDocs.length > 0 && (<><h4>Documents</h4><ul>{keyDocs.slice(0, 8).map((x) => <li key={x.path}><a href={fileUrl(d.base, x.path)} target="_blank" rel="noopener">{label(x.path.replace(/\.pdf$/i, "").split("/").pop()!)}</a></li>)}</ul></>)}
-          {w.link && (<><h4>Related</h4><ul><li><a href={MAIN + w.link.href}>{w.link.text}</a></li></ul></>)}
         </aside>
       </div>
       <div className="rule" />
